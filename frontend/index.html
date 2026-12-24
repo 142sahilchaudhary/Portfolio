@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sahil Kumar — Full Stack Developer And Data Analyst</title>
+    <meta
+      name="description"
+      content="Portfolio of Sahil Kumar, a Full Stack Developer and Data Analyst building modern, responsive, and interactive web applications with React, Node.js, Express, MongoDB, and MySQL."
+    />
+    <meta
+      name="keywords"
+      content="Sahil Kumar, Full Stack Developer and Data Analyst, React, Node.js, Express, MongoDB, MySQL, JavaScript, Portfolio"
+    />
+    <meta name="author" content="Sahil Kumar" />
+    <meta name="theme-color" content="#05070e" />
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sahil Kumar — Full Stack Developer and Data Analyst" />
+    <meta
+      property="og:description"
+      content="Explore full-stack web applications, technical skills, and contact details for Sahil Kumar."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sahil Kumar — Full Stack Developer and Data Analyst" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Sahil Kumar, Full Stack Developer and Data Analyst."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash on initial load -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var theme = saved === 'light' ? 'light' : 'dark';
+          var root = document.documentElement;
+          if (theme === 'dark') {
+            root.classList.add('dark');
+          } else {
+            root.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased selection:bg-violet-500/30 selection:text-violet-100 dark:bg-obsidian dark:text-slate-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
