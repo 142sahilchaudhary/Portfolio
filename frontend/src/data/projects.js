@@ -79,15 +79,15 @@ export const projectsData = [
       'Includes rate limiting, CORS policy, Helmet security headers, and a custom 404 page.',
     ],
     techStack: ['React.js', 'Vite', 'Tailwind CSS', 'Framer Motion', 'Express.js'],
-    liveUrl: '', // Replace with deployed Vercel URL
-    githubUrl: '', // Replace with GitHub repository URL
+    liveUrl: 'https://sahilportfolio-opal.vercel.app/', // Replace with deployed Vercel URL
+    githubUrl: 'https://github.com/142sahilchaudhary/Portfolio', // Replace with GitHub repository URL
   },
   {
     id: 'ai-vehicle-detection',
     title: 'AI Vehicle Detection System',
     category: 'Frontend & CV Concept',
     status: 'Concept Project',
-    featured: true,
+    featured: 'true',
     image: vehicleDetectionImg,
     description:
       'A frontend interface and live camera-based vehicle detection concept designed to display bounding-box overlays, vehicle counts, and traffic status panels.',
